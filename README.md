@@ -18,4 +18,4 @@ A full-stack weather application that displays real-time weather and 5-day forec
 ## Frontend Repository
 The frontend for this project is hosted in a separate repository:
 
-https://github.com/SasyaSohani/weather-app-backend
+https://github.com/SasyaSohani/weather-app-frontend
